@@ -1,0 +1,5 @@
+name,type,size_mb,dependencies,reboot,detection,blocking
+Company Portal,Win32,120,,no,file,yes
+VPN Client,Win32,85,,no,registry,yes
+Legacy LOB Suite,LOB MSI,1400,SQL Runtime,yes,unknown,yes
+Office Apps,Win32,900,,no,file,no
